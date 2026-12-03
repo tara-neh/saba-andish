@@ -653,9 +653,9 @@ button.btn {
 
     display: grid;
 
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 
-    gap: 28px;
+    gap: 20px;
 
 }
 
@@ -663,7 +663,7 @@ button.btn {
 
     position: relative;
 
-    padding: 38px 32px;
+    padding: 28px 22px;
 
     border: 1px solid #e8eaf0;
 
@@ -750,23 +750,15 @@ button.btn {
 }
 
 .service-card h3 {
-
     color: var(--navy);
-
-    font-size: 23px;
-
+    font-size: 19px;
     margin-bottom: 8px;
-
 }
 
 .service-card h4 {
-
     color: var(--gold);
-
-    font-size: 14px;
-
+    font-size: 13px;
     margin-bottom: 18px;
-
 }
 
 .service-divider {
