@@ -1594,3 +1594,108 @@ nav ul a:hover::after {
     }
 
 }
+
+/* ===== NEW FOOTER DESIGN ===== */
+
+.site-footer {
+    background: linear-gradient(135deg, #0a1427, #192b49);
+    padding: 65px 0 25px;
+    color: #ffffff;
+}
+
+.footer-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 45px;
+}
+
+.footer-contact-card {
+    min-height: 205px;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+
+    backdrop-filter: blur(12px);
+    transition: 0.3s ease;
+}
+
+.footer-contact-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    background: rgba(255, 255, 255, 0.13);
+}
+
+.footer-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(198, 165, 107, 0.15);
+    color: var(--gold-light);
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.whatsapp-icon {
+    background: #168b55;
+    color: white;
+    border-color: #168b55;
+}
+
+.footer-contact-card h3 {
+    color: var(--gold-light);
+    font-size: 16px;
+    margin-bottom: 13px;
+}
+
+.footer-contact-card p,
+.footer-contact-card a {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 2;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact-card a:hover {
+    color: var(--gold-light);
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .footer-contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .footer-contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-contact-card {
+        min-height: 175px;
+    }
+}
