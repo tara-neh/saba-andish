@@ -22,33 +22,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
     languageButton.type = "button";
 
-    // Style the language button
+    languageButton.className = "lang-switch";
 
-    languageButton.style.cssText = `
-
-        padding: 10px 18px;
-
-        border: 1px solid #c5a46d;
-
-        border-radius: 30px;
-
-        background: transparent;
-
-        color: #c5a46d;
-
-        cursor: pointer;
-
-        font-size: 14px;
-
-        margin-inline-start: 12px;
-
-        transition: all 0.3s ease;
-
-    `;
-
+  
     // Add the button to the navigation bar
 
+    const headerActions = document.querySelector(".header-actions");
+
+if (headerActions) {
+    headerActions.prepend(languageButton);
+} else {
     navbar.appendChild(languageButton);
+}
 
     // Set the default language
 
@@ -113,3 +98,4 @@ document.addEventListener("DOMContentLoaded", function () {
     changeLanguage("fa");
 
 });
+
