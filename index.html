@@ -776,6 +776,7 @@
 
                 <a href="#contact"
                    class="package-button silver-button"
+                   data-package="SILVER"
                    data-fa="انتخاب بسته نقره‌ای"
                    data-en="Choose Silver">
                     انتخاب بسته نقره‌ای
@@ -869,10 +870,11 @@
                 </ul>
 
                 <a href="#contact"
-                   class="package-button gold-button"
-                   data-fa="انتخاب بسته طلایی"
-                   data-en="Choose Gold">
-                    انتخاب بسته طلایی
+                    class="package-button gold-button"
+                    data-package="GOLD"
+                    data-fa="انتخاب بسته طلایی"
+                    data-en="Choose Gold">
+                        انتخاب بسته طلایی
                 </a>
 
             </article>
@@ -956,12 +958,15 @@
 
                 </ul>
 
-                <a href="#contact"
-                   class="package-button platinum-button"
-                   data-fa="انتخاب بسته VIP"
-                   data-en="Choose Platinum VIP">
-                    انتخاب بسته VIP
-                </a>
+                
+                    <a href="#contact"
+                       class="package-button platinum-button"
+                       data-package="PLATINUM VIP"
+                       data-fa="انتخاب بسته VIP"
+                       data-en="Choose Platinum VIP">
+                            انتخاب بسته VIP
+                    </a>
+
 
             </article>
 
@@ -1266,17 +1271,14 @@
 
                 <div class="footer-icon whatsapp-icon">◉</div>
 
-                <h3>WhatsApp</h3>
+                    <h3>WhatsApp</h3>
 
-                <a href="https://wa.me/989126126729"
-
+                <a href="https://wa.me/989127126729"
                    target="_blank"
-
                    rel="noopener noreferrer"
-
                    dir="ltr">
 
-                    ۰۹۱۲۶۱۲۶۷۲۹
+                    ۰۹۱۲۷۱۲۶۷۲۹
 
                 </a>
 
@@ -1302,7 +1304,7 @@
 <!-- FLOATING WHATSAPP BUTTON -->
 
 <a
-    href="https://wa.me/989126126729"
+    href="https://wa.me/989127126729"
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"
@@ -1315,6 +1317,99 @@
 
 </a>
 
+<!-- ================= MEMBERSHIP FORM MODAL ================= -->
+
+<div class="membership-modal" id="membershipModal">
+
+    <div class="membership-modal-overlay"></div>
+
+    <div class="membership-modal-content">
+
+        <button type="button"
+                class="modal-close"
+                id="closeMembershipModal"
+                aria-label="Close">
+            &times;
+        </button>
+
+        <span class="modal-eyebrow">SABA ANDISH</span>
+
+        <h2
+            data-fa="درخواست عضویت"
+            data-en="Membership Request">
+            درخواست عضویت
+        </h2>
+
+        <p
+            data-fa="برای ثبت درخواست، اطلاعات زیر را تکمیل کنید."
+            data-en="Please complete the following information.">
+            برای ثبت درخواست، اطلاعات زیر را تکمیل کنید.
+        </p>
+
+        <form id="membershipForm">
+
+            <label
+                for="customerName"
+                data-fa="نام و نام خانوادگی"
+                data-en="Full Name">
+                نام و نام خانوادگی
+            </label>
+
+            <input
+                type="text"
+                id="customerName"
+                name="customerName"
+                placeholder="نام و نام خانوادگی"
+                required
+                autocomplete="name">
+
+            <label
+                for="customerPhone"
+                data-fa="شماره تماس"
+                data-en="Phone Number">
+                شماره تماس
+            </label>
+
+            <input
+                type="tel"
+                id="customerPhone"
+                name="customerPhone"
+                placeholder="0912xxxxxxx"
+                required
+                autocomplete="tel"
+                inputmode="tel">
+
+            <label
+                data-fa="پکیج انتخاب‌شده"
+                data-en="Selected Package">
+                پکیج انتخاب‌شده
+            </label>
+
+            <div class="selected-package-box"
+                 id="selectedPackage">
+                هنوز پکیجی انتخاب نشده است
+            </div>
+
+            <button type="submit"
+                    class="membership-submit"
+                    data-fa="ارسال درخواست در واتساپ"
+                    data-en="Send Request via WhatsApp">
+                ارسال درخواست در واتساپ
+            </button>
+
+            <small
+                data-fa="پس از ارسال، گفت‌وگوی واتساپ برای شما باز خواهد شد."
+                data-en="WhatsApp will open after submitting your request.">
+                پس از ارسال، گفت‌وگوی واتساپ برای شما باز خواهد شد.
+            </small>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- ================= END MEMBERSHIP FORM ================= -->
 
 </body>
 
